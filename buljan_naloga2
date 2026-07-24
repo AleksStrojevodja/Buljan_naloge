@@ -1,0 +1,8 @@
+beseda = input("Vpiši besedo: ")
+Dolžina_besede = izračunaj dolžino besede ( beseda )
+Moč = 0
+for i in range(Dolžina_besede):
+    črka = Posamezna črka v besedi 
+    if (črka = "a") or (črka = "e") or (črka = "i")  or (črka = "u")  or (črka = "o"): 
+      Moč = Moč+1
+print("Moč")
