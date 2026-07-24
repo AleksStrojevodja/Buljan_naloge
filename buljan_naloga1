@@ -1,0 +1,7 @@
+St = int(input("Vpiši število: "))
+for i in range (St < 2):
+   St = St/2
+if St = 1:
+   print("Tik")
+else:
+     print("Tak")
